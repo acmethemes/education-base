@@ -52,8 +52,6 @@ Education Base bundles the following third-party resources:
 
 == Screenshots ==
 
-- https://pixabay.com/en/read-book-girl-study-learn-sofa-515531/ - License CC0 Public Domain
-- university.jpg :  https://pixabay.com/en/universit%C3%A4tsklinikum-ulm-1366020/ - License CC0 Public Domain
 - no-image-340-240.png : Self Created - License CC0 Public Domain
 
 
